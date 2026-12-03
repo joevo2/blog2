@@ -20,5 +20,19 @@ export default defineConfig({
       }],
     }),
   ],
+  vite: {
+    server: {
+      fs: {
+        // Vite's development file server otherwise exposes the migration sources.
+        deny: [
+          ".env", ".env.*", ".dev.vars", ".dev.vars.*",
+          "*.{crt,pem,key,p12,pfx,cer,der}", ".npmrc", ".yarnrc.yml", "**/.git/**",
+          ...["content", "seed", ".wrangler"].map((directory) =>
+            fileURLToPath(new URL(`./${directory}/**`, import.meta.url)),
+          ),
+        ],
+      },
+    },
+  },
   devToolbar: { enabled: false },
 });
