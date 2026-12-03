@@ -15,3 +15,7 @@ For initial setup, supply `BLOG2_SETUP_PASSWORD` as a temporary Worker secret th
 ## Comment moderation
 
 EmDash enables threaded guest discussions on posts through the seed. For an initialized database, enable comments on the **Posts** content type in EmDash Admin. Set moderation to **All comments require approval**, turn off **Auto-approve authenticated users**, and set **Close comments after (days)** to **90**. EmDash 1.6.0 supports enabling comments in the seed, but stores moderation and expiration settings separately in the collection. Review submissions under **Comments** in EmDash Admin.
+
+### Optional comment email alerts
+
+Alerts are off by default. To enable them in a future deployment, configure a Cloudflare Email Sending binding named `COMMENT_EMAIL` restricted to the verified recipient. Supply `BLOG2_COMMENT_EMAIL_ENABLED=true`, `BLOG2_COMMENT_EMAIL_FROM`, `BLOG2_COMMENT_EMAIL_TO`, and `BLOG2_COMMENT_EMAIL_ADMIN_URL` as Worker environment variables. The sender must belong to an onboarded sending domain. Alerts contain the post title and moderation link.
