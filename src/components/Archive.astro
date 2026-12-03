@@ -1,5 +1,5 @@
 ---
-import { getEmDashCollection, getTaxonomyTermsWithCacheHint } from "emdash";
+import { getEmDashCollection, getTaxonomyTermsWithCacheHint, getTermsForEntries } from "emdash";
 import Site from "../layouts/Site.astro";
 
 interface Props {
@@ -19,22 +19,34 @@ const size = 5;
 const title = term?.label ?? (taxonomy === "tag" ? "Tags" : taxonomy === "category" ? "Categories" : "Blog");
 const pagePath = (number: number) => number ? "/blog/page/" + number : "/blog";
 const posts = taxonomy ? entries : entries.slice(page * size, (page + 1) * size);
+const categories = taxonomy && !slug
+  ? new Map()
+  : await getTermsForEntries("posts", posts.map(({ data }) => data.id), "category");
 ---
 <Site title={title}>
-  <h1>{title}</h1>
+  <h1 class:list={{ "feed-heading": !taxonomy }}>{title}</h1>
   {taxonomy && !slug ? (
     <ul>{terms.map((item) => <li><a href={`/${taxonomy}/${item.slug}`}>{item.label}</a></li>)}</ul>
   ) : (
     <>
-      {posts.map(({ id, data }) => (
-        <article>
-          <h2><a href={`/posts/${id}`}>{data.title}</a></h2>
-          {data.excerpt && <p>{data.excerpt}</p>}
-        </article>
-      ))}
+      {posts.map(({ id, data }) => {
+        const date = data.original_date ? new Date(data.original_date) : data.publishedAt;
+        const category = categories.get(data.id)?.[0];
+        const href = `/posts/${id}`;
+        return (
+          <article class="feed-item">
+            <div class="feed-meta">
+              {date && <time datetime={date.toISOString()}>{date.toLocaleDateString("en-MY", { month: "long", year: "numeric", timeZone: "UTC" })}</time>}
+              {category && <a href={`/category/${category.slug}`}>{category.label}</a>}
+            </div>
+            <h2><a href={href}>{data.title}</a></h2>
+            {data.excerpt && <a class="description" href={href}>{data.excerpt}</a>}
+          </article>
+        );
+      })}
       {posts.length === 0 && <p>No published posts yet.</p>}
       {!taxonomy && (
-        <nav aria-label="Blog pages">
+        <nav class="archive-links" aria-label="Blog pages">
           {page > 0 && <a href={pagePath(page - 1)}>Newer posts</a>}
           {(page + 1) * size < entries.length && <a href={pagePath(page + 1)}>Older posts</a>}
         </nav>
@@ -42,3 +54,13 @@ const posts = taxonomy ? entries : entries.slice(page * size, (page + 1) * size)
     </>
   )}
 </Site>
+<style>
+  .feed-heading { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .feed-item { margin: 0 0 32px; }
+  .feed-meta { display: flex; flex-wrap: wrap; gap: 10px; font-size: .875rem; text-transform: uppercase; font-weight: 600; }
+  .feed-meta a { color: var(--secondary); }
+  .feed-item h2 { margin: 0 0 13px; }
+  .feed-item h2 a, .description { color: var(--text); }
+  .feed-item h2 a:hover, .description:hover { text-decoration: underline; }
+  .archive-links { display: flex; flex-wrap: wrap; gap: 18px; }
+</style>

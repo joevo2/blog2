@@ -15,7 +15,7 @@ const originalDate = data && "original_date" in data ? data.original_date : unde
 const excerpt = data && "excerpt" in data ? data.excerpt : undefined;
 const date = originalDate ? new Date(originalDate) : data?.publishedAt;
 ---
-<Site title={data?.title ?? "Page not found"} description={excerpt}>
+<Site title={data?.title ?? "Page not found"} description={excerpt} post={collection === "posts"}>
   {entry ? (
     <article>
       <h1 {...entry.edit.title}>{entry.data.title}</h1>
