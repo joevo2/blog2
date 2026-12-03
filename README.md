@@ -8,7 +8,7 @@ Run `npm ci` and `npm run dev`. Open `/_emdash/admin` and include seed content d
 
 ## Cloudflare
 
-The Worker and D1 database are both named `blog2`. The public custom domain is `v3.joevo2.com`. The `workers.dev` address is also enabled for existing EmDash passkeys. Run `npm run deploy` with Wrangler authenticated. For a new database, restrict access to EmDash during initial setup and include the seed content. Subsequent builds regenerate the seed without overwriting entries in an initialized database.
+The Worker and D1 database are both named `blog2`. The public custom domain is `beta.joevo2.com`. The `workers.dev` address is also enabled for existing EmDash passkeys. Run `npm run deploy` with Wrangler authenticated. For a new database, restrict access to EmDash during initial setup and include the seed content. Subsequent builds regenerate the seed without overwriting entries in an initialized database.
 
 For initial setup, supply `BLOG2_SETUP_PASSWORD` as a temporary Worker secret through Wrangler's `--secrets-file` option. Use the username `blog2` and the temporary password on the admin page. Remove the temporary secret once the administrator has registered.
 
