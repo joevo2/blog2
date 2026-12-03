@@ -1,4 +1,5 @@
 import cloudflare from "@astrojs/cloudflare";
+import { cacheCloudflare } from "@astrojs/cloudflare/cache";
 import react from "@astrojs/react";
 import { d1 } from "@emdash-cms/cloudflare";
 import { defineConfig } from "astro/config";
@@ -8,10 +9,17 @@ import { fileURLToPath } from "node:url";
 export default defineConfig({
   output: "server",
   adapter: cloudflare({ imageService: "passthrough" }),
+  cache: { provider: cacheCloudflare() },
+  // Keep the TTL short in case a content update cannot purge the edge cache.
+  routeRules: {
+    "/": { maxAge: 300, tags: ["pages"] },
+    "/blog": { maxAge: 300, tags: ["posts"] },
+  },
   integrations: [
     react(),
     emdash({
       database: d1({ binding: "DB" }),
+      toolbar: "client",
       plugins: [{
         id: "blog2-comment-email",
         version: "1.0.0",
