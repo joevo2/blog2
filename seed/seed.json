@@ -1,0 +1,3845 @@
+{
+  "$schema": "https://emdashcms.com/seed.schema.json",
+  "version": "1",
+  "meta": {
+    "name": "Joel Yek"
+  },
+  "settings": {
+    "title": "Joel Yek",
+    "tagline": "Web and mobile development, talks, and workshops."
+  },
+  "collections": [
+    {
+      "slug": "pages",
+      "label": "Pages",
+      "labelSingular": "Page",
+      "urlPattern": "/pages/{slug}",
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "type": "portableText",
+          "searchable": true
+        }
+      ],
+      "supports": [
+        "drafts",
+        "revisions",
+        "preview",
+        "search",
+        "seo"
+      ]
+    },
+    {
+      "slug": "posts",
+      "label": "Posts",
+      "labelSingular": "Post",
+      "urlPattern": "/posts/{slug}",
+      "fields": [
+        {
+          "slug": "title",
+          "label": "Title",
+          "type": "string",
+          "required": true,
+          "searchable": true
+        },
+        {
+          "slug": "content",
+          "label": "Content",
+          "type": "portableText",
+          "searchable": true
+        },
+        {
+          "slug": "excerpt",
+          "label": "Description",
+          "type": "text"
+        },
+        {
+          "slug": "original_date",
+          "label": "Original publication date",
+          "type": "datetime"
+        }
+      ],
+      "supports": [
+        "drafts",
+        "revisions",
+        "preview",
+        "search",
+        "seo"
+      ]
+    }
+  ],
+  "taxonomies": [
+    {
+      "name": "category",
+      "label": "Categories",
+      "labelSingular": "Category",
+      "hierarchical": true,
+      "collections": [
+        "posts"
+      ],
+      "terms": [
+        {
+          "slug": "introduction",
+          "label": "Introduction"
+        },
+        {
+          "slug": "self",
+          "label": "Self"
+        },
+        {
+          "slug": "worklife",
+          "label": "Worklife"
+        },
+        {
+          "slug": "code",
+          "label": "Code"
+        },
+        {
+          "slug": "tech",
+          "label": "Tech"
+        },
+        {
+          "slug": "life",
+          "label": "Life"
+        },
+        {
+          "slug": "recommendation",
+          "label": "Recommendation"
+        },
+        {
+          "slug": "startup",
+          "label": "startup"
+        },
+        {
+          "slug": "react-native",
+          "label": "React Native"
+        }
+      ]
+    },
+    {
+      "name": "tag",
+      "label": "Tags",
+      "labelSingular": "Tag",
+      "hierarchical": false,
+      "collections": [
+        "posts"
+      ],
+      "terms": [
+        {
+          "slug": "introduction",
+          "label": "Introduction"
+        },
+        {
+          "slug": "tech",
+          "label": "Tech"
+        },
+        {
+          "slug": "dark-secret",
+          "label": "Dark Secret"
+        },
+        {
+          "slug": "procrastination",
+          "label": "Procrastination"
+        },
+        {
+          "slug": "worklife",
+          "label": "Worklife"
+        },
+        {
+          "slug": "startup",
+          "label": "Startup"
+        },
+        {
+          "slug": "corporate",
+          "label": "Corporate"
+        },
+        {
+          "slug": "code",
+          "label": "Code"
+        },
+        {
+          "slug": "linux",
+          "label": "Linux"
+        },
+        {
+          "slug": "examples",
+          "label": "Examples"
+        },
+        {
+          "slug": "quotes",
+          "label": "Quotes"
+        },
+        {
+          "slug": "life",
+          "label": "Life"
+        },
+        {
+          "slug": "tips",
+          "label": "Tips"
+        },
+        {
+          "slug": "news",
+          "label": "News"
+        },
+        {
+          "slug": "rant",
+          "label": "rant"
+        },
+        {
+          "slug": "react-native",
+          "label": "React Native"
+        },
+        {
+          "slug": "workshop",
+          "label": "Workshop"
+        },
+        {
+          "slug": "coding",
+          "label": "Coding"
+        },
+        {
+          "slug": "2020",
+          "label": "2020"
+        }
+      ]
+    }
+  ],
+  "content": {
+    "pages": [
+      {
+        "id": "pages-about",
+        "slug": "about",
+        "status": "published",
+        "data": {
+          "title": "Joel Yek",
+          "content": [
+            {
+              "_type": "image",
+              "_key": "content-0",
+              "alt": "Joel giving Expo talk",
+              "asset": {
+                "url": "/media/18839699_1147547678725323_7972906241950516554_o.jpg"
+              }
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "I'm Joel Yek, a web and mobile app developer, speaker, workshop conductor, and podcast listener living in Kuala Lumpur, Malaysia 🇲🇾",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "I mainly develop web app using React and NodeJS, and mobile app with React Native. On the side I give talks and conduct React Native workshop around Malaysia.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-3-markDefs-0",
+                  "href": "https://joevo2.com/blog"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-3-markDefs-1",
+                  "href": "https://twitter.com/joevo2"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "Check out the ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-1",
+                  "text": "blog",
+                  "marks": [
+                    "content-3-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-2",
+                  "text": " section for my update, thought and tutorial or you can just follow me on twitter ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-3",
+                  "text": "@joevo2",
+                  "marks": [
+                    "content-3-markDefs-1"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Recent Progress",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Currently in the midst of an exciting career move. Stay tuned. ",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "Previously was working with BAE Systems Digital Intelligence in React front-end development, along with extensive usage of TypeScript where I'm attached to a GIS project.",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-7-markDefs-0",
+                  "href": "https://getvase.com"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-7-markDefs-1",
+                  "href": "https://apps.apple.com/my/app/vase-surveys/id1342109487"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-7-markDefs-2",
+                  "href": "https://play.google.com/store/apps/details?id=ai.vase.jaguar&hl=en"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-7-markDefs-3",
+                  "href": "https://vase.ai"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "Previously lead the development for the ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-1",
+                  "text": "respondent dashboard",
+                  "marks": [
+                    "content-7-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-2",
+                  "text": " and mobile app (",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-3",
+                  "text": "iOS",
+                  "marks": [
+                    "content-7-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-4",
+                  "text": "/",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-5",
+                  "text": "Android",
+                  "marks": [
+                    "content-7-markDefs-2"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-6",
+                  "text": ") for ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-7",
+                  "text": "Vase.ai",
+                  "marks": [
+                    "content-7-markDefs-3"
+                  ]
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-8-markDefs-0",
+                  "href": "https://github.com/joevo2/johor-spending-tracking"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-8-markDefs-1",
+                  "href": "https://getctoreactnative.peatix.com/?lang=en-my"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "Conducted React Native ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-1",
+                  "text": "workshop",
+                  "marks": [
+                    "content-8-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-2",
+                  "text": " with ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-3",
+                  "text": "GetCTO",
+                  "marks": [
+                    "content-8-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-4",
+                  "text": ", HELP College of Arts and Technology and various other developer community events around KL/Malaysia 😊",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            }
+          ]
+        }
+      },
+      {
+        "id": "pages-contacts",
+        "slug": "contacts",
+        "status": "published",
+        "data": {
+          "title": "Contact me",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-0-markDefs-0",
+                  "href": "https://twitter.com/joevo2"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-0-markDefs-1",
+                  "href": "mailto:joevo2@gmail.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "Tweet me ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-1",
+                  "text": "@joveo2",
+                  "marks": [
+                    "content-0-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-2",
+                  "text": " or just send me an email at ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-3",
+                  "text": "joevo2@gmail.com",
+                  "marks": [
+                    "content-0-markDefs-1"
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ],
+    "posts": [
+      {
+        "id": "posts-first-post",
+        "slug": "first-post",
+        "status": "published",
+        "data": {
+          "title": "The First Post - After the migration 😂",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "You are here either because you’ve been doing research about me or you have been browsing some old post in this blog because of an interesting article that I’ve posted. 😏 ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "This post will serve as an introduction on why and how (technical aspect) I started this blog. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "h3",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "Why?",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "The main reason that I have started this blog is for it to serve as a personal space. A space where I can write down my thoughts, coding related post or just about anything that I personally have interest on, be it AI or AR plus maybe a podcast of my own in the not too far future. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-4-markDefs-0",
+                  "href": "https://medium.com/m/global-identity?redirectUrl=https://medium.freecodecamp.org/building-your-personal-brand-as-a-new-web-developer-f6d4150fd217"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-4-markDefs-1",
+                  "href": "https://marco.org"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-4-markDefs-2",
+                  "href": "https://hackernoon.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Btw I was probably thinking something along the line of what is written ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-1",
+                  "text": "here",
+                  "marks": [
+                    "content-4-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-2",
+                  "text": " about having a personal brand. Plus I'm probably inspired by developer/entrepreneur like ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-3",
+                  "text": "Marco Arment",
+                  "marks": [
+                    "content-4-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-4",
+                  "text": " and maybe some other article from ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-5",
+                  "text": "Hacker Noon",
+                  "marks": [
+                    "content-4-markDefs-2"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-6",
+                  "text": " as well.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "h3",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "How?",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "h4",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "Backstory",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "Originally, I wanted to just start a Medium blog instead of reinventing the wheel. Thanks to our dear beloved Prime Minister of Malaysia, Najib Razak. Medium, with its wonderful engineering blog post and inspiring article are DNS blocked in Malaysia. Yeah... of course I can by pass it with my Google DNS but my fellow Malaysian wouldn't be able to read it 😢",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "Alternatives like the “self-hosted” Medium like blogging platform Ghost needs a proper server environment to run it. It would either cost like 5USD/month hosted by Ghost or free using Heroku but with all the troublesome stuff associated with it like setting up a brand new account as well as New Relic to ping it to ensure the blog doesn’t go to sleep every 30 min and taking up to a minute to wake up to serve you a humble post.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-9-markDefs-0",
+                  "href": "https://www.netlify.com"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-9-markDefs-1",
+                  "href": "https://vase.ai"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-9-markDefs-2",
+                  "href": "https://jamstack.org"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-9-markDefs-3",
+                  "href": "http://surge.sh"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-9-markDefs-4",
+                  "href": "https://www.staticgen.com"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "Saw some tweet about the ease of use and awesomeness of static site generator as well as static site hosting solution by ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-1",
+                  "text": "Netlify",
+                  "marks": [
+                    "content-9-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-2",
+                  "text": " as well as sharing by my dear beloved CTO from ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-3",
+                  "text": "Vase.ai",
+                  "marks": [
+                    "content-9-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-4",
+                  "text": " about ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-5",
+                  "text": "JAM Stack",
+                  "marks": [
+                    "content-9-markDefs-2"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-6",
+                  "text": " and ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-7",
+                  "text": "Surge",
+                  "marks": [
+                    "content-9-markDefs-3"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-8",
+                  "text": ". Then boom I created my own site with a few click of button on Netlify with ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-9",
+                  "text": "this",
+                  "marks": [
+                    "content-9-markDefs-4"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-10",
+                  "text": " ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-10",
+              "style": "h4",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-0",
+                  "text": "Solution",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-11",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-11-children-0",
+                  "text": "Netlify + GitHub",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-12",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-12-children-0",
+                  "text": "Static site generator - Hugo/Gatsby",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-13",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-13-markDefs-0",
+                  "href": "https://github.com/gatsbyjs/gatsby"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-13-children-0",
+                  "text": "Well went to KLJS and was introduced on the awesomeness of ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-13-children-1",
+                  "text": "Gatsby",
+                  "marks": [
+                    "content-13-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-13-children-2",
+                  "text": " and almost switched to it instantly as I'm more familiar with JS and React instead of Hugo using Go lang LOL. Did not really realise Hugo was based on Go, that's the reason why I couldn't really able to customise it. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-14",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-14-children-0",
+                  "text": "This was a fun little project, I will try my best to have at least one post per week and build my little own blogs and help out others with some coding guide on JS thing's that I have learned that would be useful for many others like how not to use this.bind and jump staright to fat arrow with ES6 and stuff 😊",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "You are here either because you’ve been doing research about me or you have been browsing some old post in this blog because of an interesting article that I’ve posted.",
+          "original_date": "2017-07-05T20:04:40.407Z"
+        },
+        "taxonomies": {
+          "category": [
+            "introduction"
+          ],
+          "tag": [
+            "introduction",
+            "tech"
+          ]
+        }
+      },
+      {
+        "id": "posts-dark-little-secret",
+        "slug": "dark-little-secret",
+        "status": "published",
+        "data": {
+          "title": "Dark Little Secret",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "When your colleague is way more productive and focused. He even have a YouTube on with programming tutorial and in the mean time focusing on the task on hand. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "The shitty feeling you have persists yet you just cant get through it, no song, no coffee, no nothing can get you focussed. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "And you are way overdue for your current task on hand. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "LOL this is supposed to be a self branding blog. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "But I should be real as well. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "I am in need of a solution, why can't I just do it like I'm playing the sims or city skylines and do what is right and propel myself forward. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "Human being? Well other human are able to do so. Is not about Human is about you, yourself.",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "When your colleague is way more productive and focused. He even have a YouTube on with programming tutorial and in the mean time focusing on the task on hand. ",
+          "original_date": "2017-11-01T16:11:19.000Z"
+        },
+        "taxonomies": {
+          "category": [
+            "self"
+          ],
+          "tag": [
+            "dark-secret"
+          ]
+        }
+      },
+      {
+        "id": "posts-i-am-a-chronic-procrastinator",
+        "slug": "i-am-a-chronic-procrastinator",
+        "status": "published",
+        "data": {
+          "title": "I am a chronic procrastinator",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "I always thought that my dad was wrong. \"No I did not sleep and expect the issues will get solved by itself, I totally did not...\", I said to myself deep within.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "But do I?",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-2-markDefs-0",
+                  "href": "https://github.com/getsambal/sambal"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-2-markDefs-1",
+                  "href": "https://farmbot.io/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "I love to take on projects. From calendar that upgrade your life, to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-1",
+                  "text": "tinder food app ",
+                  "marks": [
+                    "content-2-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-2",
+                  "text": "that are supposed to solve all your \"what to eat dilemma\", to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-3",
+                  "text": "farmbot",
+                  "marks": [
+                    "content-2-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-4",
+                  "text": " that would democratise farmers access to modern technology, to kickstarting a titanium pen, to freelancing various of web and application development.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "It really do seems like I'm a person that love to take on adventure and building awesome stuff.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "But did I even completed them? Did any one of those came out successful? or even at come out at a usable form? LOL",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-5-markDefs-0",
+                  "href": "https://waitbutwhy.com/2013/10/why-procrastinators-procrastinate.html"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Anyhow this is quite a nice article for fellow procrastinator out there. Hope it change your life at least by a bit. By taming the ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-1",
+                  "text": "Instant Gratification Monkey",
+                  "marks": [
+                    "content-5-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-2",
+                  "text": ".",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "I always thought that my dad was wrong. \"No I did not sleep and expect the issues will get solved by itself, I totally did not...\", I said to myself deep within.",
+          "original_date": "2018-01-02T10:23:13.000Z"
+        },
+        "taxonomies": {
+          "category": [
+            "self"
+          ],
+          "tag": [
+            "procrastination"
+          ]
+        }
+      },
+      {
+        "id": "posts-from-startup-to-corporate",
+        "slug": "from-startup-to-corporate",
+        "status": "published",
+        "data": {
+          "title": "From Startup to Corporate",
+          "content": [
+            {
+              "_type": "image",
+              "_key": "content-0",
+              "alt": "",
+              "asset": {
+                "url": "/media/career-1-lg.jpg"
+              }
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Last year I've made a decision, a decision that remove myself from the comfort zone that I'm in for the past 2 years. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-2-markDefs-0",
+                  "href": "https://vase.ai"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "Working in ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-1",
+                  "text": "Vase",
+                  "marks": [
+                    "content-2-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-2",
+                  "text": " is an experience that I would value for the rest of my life. Seeing how my company's founders work with their blood and sweat. Building it piece by piece from mere 5 employees all the way to 20+ employees. Working painstakingly to get the company moving at the right direction and making sure that we are well feed and productive. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "I'm in awe. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "I was impressed and afraid. Afraid of starting a company myself, which I did before joining the company because I could understand their pain, at least part of it. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Starting a company is easy, maintaining and growing one is crazily hard. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "What I wanted to write in this article wasn't about Vase, nor is it about my life in startup. Instead, the differences and process that I go through from startup to corporate. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "In a startup you get to see up and close on how the company is being run. How the founders manage and hustle between tasks. From cold calling client, to presenting in our town hall session, to getting our toilet fix, to the late night delivery that need to get into the hand of client tomorrow morning. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "It was tough, it was fun, but it was all worth it.  ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "In corporate you see none of that (minus the occasional late night crunch 😂), but instead you get to see how systems and process manage 100s of peoples working toward a single goal and project. The intricate system that connects all the effort in getting things done. This is what I learnt in the past 2 month, the most productive 2 months I had for a while. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-10",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-0",
+                  "text": "But processes gets in the way, even simple things like doing a version bump on a ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-1",
+                  "text": "package.json",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-2",
+                  "text": " requires approval from the UK team. Things that could be easily deployed gets delayed. Improvement and tech that should be built being moved down to the next sprint. Business priorities and delivery have the utmost importance. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-11",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-11-children-0",
+                  "text": "I'm glad that I joined. Finally I'm able to not miss deadlines and feeling happier in this 3 years of professional coding life. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-12",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-12-children-0",
+                  "text": "Even though the total code or technical knowledge gained is definitely lesser than of working in a startup. The way they manage us through Jira and SAP timesheet as well as the sprint planning, daily standup, retrospection wasn't something new or innovative but it manage to manage me. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-13",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-13-children-0",
+                  "text": "I'm able to delivery, I felt happier by the end of the day. I can't slack the whole day and tell them I had a bad day. I had to log my time against a task be it a bugfix or a feature delivery. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-14",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-14-children-0",
+                  "text": "Let me reiterate, if you are into getting all the technical knowledge in building a product by all mean join a startup. You learn how to build things out of nothingness. If you are into improving yourself, manage yourself, learn and observe how and why things are being done in such way in big corporate MNC by all means join the corporate that best align to your vision or that it could propel you further in your career. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-15",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-15-children-0",
+                  "text": "I'm glad I left my previous job, but I'm gracious for what I have been thought in Vase. Thank you Asy, Zhen and Julie. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-16",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-16-markDefs-0",
+                  "href": "https://vase.ai/careers/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-16-children-0",
+                  "text": "PS: ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-16-children-1",
+                  "text": "Vase",
+                  "marks": [
+                    "content-16-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-16-children-2",
+                  "text": " is always hiring and I can assure you that they really do appreciate talented individual. BAE Systems too is hiring just drop me a mail if you are interested.",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Last year I made a decision, a decision that remove myself from the comfort zone that I had been in for the past 2 years. \n",
+          "original_date": "2019-04-11T14:36:58.450Z"
+        },
+        "taxonomies": {
+          "category": [
+            "worklife"
+          ],
+          "tag": [
+            "worklife",
+            "startup",
+            "corporate"
+          ]
+        }
+      },
+      {
+        "id": "posts-linux-basics",
+        "slug": "linux-basics",
+        "status": "published",
+        "data": {
+          "title": "Linux Basics",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "To see current Directory - ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-1",
+                  "text": "pwd",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Example output, /User/Joel",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "List Directory - ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-1",
+                  "text": "ls",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "For more advance view ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-1",
+                  "text": "ls -ls",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-2",
+                  "text": " for viewing file permission.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Change Directory - ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-1",
+                  "text": "cd",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-1",
+                  "text": "cd Document",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "cd ..",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-1",
+                  "text": " to go back up one directory (from ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-2",
+                  "text": "/Joel/Document",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-3",
+                  "text": " to ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-4",
+                  "text": "/Joel",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-5",
+                  "text": ")",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "Copy — ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-1",
+                  "text": "cp",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-1",
+                  "text": "cp Joel.txt Document",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-2",
+                  "text": " (Copy to Document)",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-1",
+                  "text": "cp Joel.txt Joel1.txt",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-2",
+                  "text": " (Make 2 copy of same file but different name)",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-10",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-0",
+                  "text": "Move (Cut) — ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-1",
+                  "text": "mv",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-11",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-11-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-11-children-1",
+                  "text": "mv Joel.txt Document",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-11-children-2",
+                  "text": " (Move to Document)",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-12",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-12-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-12-children-1",
+                  "text": "mv Joel.txt Joel1.txt",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-12-children-2",
+                  "text": " (To rename file)",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-13",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-13-children-0",
+                  "text": "Remove (delete) - ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-13-children-1",
+                  "text": "rm",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-14",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-14-children-0",
+                  "text": "rm",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-14-children-1",
+                  "text": " to remove normal file",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-15",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-15-children-0",
+                  "text": "rm -rf",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-15-children-1",
+                  "text": " force remove, to remove directory(folder) containing files/folders",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-16",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-16-children-0",
+                  "text": "Remove Directory (Folder)",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-17",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-17-children-0",
+                  "text": "Only works if folder is empty if not use ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-17-children-1",
+                  "text": "rm -rf",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-18",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-18-children-0",
+                  "text": "Text Editor, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-18-children-1",
+                  "text": "nano",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-18-children-2",
+                  "text": " or ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-18-children-3",
+                  "text": "vi",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-19",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-19-children-0",
+                  "text": "Example ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-19-children-1",
+                  "text": "nano Joel.txt",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-20",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-20-children-0",
+                  "text": "If file already exists it will edit it, if it doesn’t exists it will create one when you save it.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-21",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-21-children-0",
+                  "text": "Get root privilege ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-21-children-1",
+                  "text": "sudo",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-22",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-22-children-0",
+                  "text": "Example ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-22-children-1",
+                  "text": "sudo nano Joel.txt",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-22-children-2",
+                  "text": ", to edit file that require root access",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-23",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-23-children-0",
+                  "text": "Example ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-23-children-1",
+                  "text": "sudo rm Joel.txt",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-24",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-24-children-0",
+                  "text": "Change file permission ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-24-children-1",
+                  "text": "chmod 666",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-25",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-25-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-25-children-1",
+                  "text": "chmod 666 Joel.txt",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-26",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-26-children-0",
+                  "text": "chmod 666",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-26-children-1",
+                  "text": " means that all users can read and write but do not execute",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-27",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-27-children-0",
+                  "text": "chmod 777",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-27-children-1",
+                  "text": " allows all actions for all users",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-28",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-28-children-0",
+                  "text": "chmod 744",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-28-children-1",
+                  "text": " allows only owner to do all actions, group and other are allowed only to read",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-29",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-29-children-0",
+                  "text": "echo",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-29-children-1",
+                  "text": " for system to return output",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-30",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-30-children-0",
+                  "text": "Example, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-30-children-1",
+                  "text": "echo Joel",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-30-children-2",
+                  "text": ", output, ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-30-children-3",
+                  "text": "Joel",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-31",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-31-children-0",
+                  "text": "whoami",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-31-children-1",
+                  "text": " to see current User name.",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Some nice essential linux command",
+          "original_date": "2013-12-16T09:58:55.570Z"
+        },
+        "taxonomies": {
+          "category": [
+            "code"
+          ],
+          "tag": [
+            "code",
+            "linux"
+          ]
+        }
+      },
+      {
+        "id": "posts-ar-practical-example",
+        "slug": "ar-practical-example",
+        "status": "draft",
+        "data": {
+          "title": "Augmented Reality (AR) practical example",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "Product info https://twitter.com/yumaSoerianto/status/1010789932745388032",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Newspaper https://twitter.com/nathangitter/status/1010599486303981570",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "Currency exchange https://twitter.com/mortenjust/status/1009426050365952001",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "Additional info https://twitter.com/hturan/status/1005470052920037376",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Food label https://twitter.com/AndrewProjDent/status/981635577488519170",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Map + Fitness https://twitter.com/heyadam/status/872278723700994048",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "Plane detection AR Kit 1.5 https://twitter.com/nobbis/status/956315668395130880",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            }
+          ],
+          "excerpt": "Potential real world application of AR",
+          "original_date": "2018-09-26T12:43:53.933Z"
+        },
+        "taxonomies": {
+          "category": [
+            "tech"
+          ],
+          "tag": [
+            "tech",
+            "examples"
+          ]
+        }
+      },
+      {
+        "id": "posts-out-of-your-league",
+        "slug": "out-of-your-league",
+        "status": "published",
+        "data": {
+          "title": "Even if is out of your league, doesn’t mean you shouldn’t try it.",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "Even if is out of your league doesn’t mean you shouldn’t try it. Don’t give yourself chances to imagine “what if?”",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Grip your hand and all you’re holding is yourself and some air, let go of your grip and you have the whole world in your hand.",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "You don’t have to think about what things you like, just think of the things you don’t like and don’t do it 😊",
+                  "marks": []
+                }
+              ],
+              "listItem": "bullet",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "By Ng Pay Zhi 😊 thanks for the inspiring “quotes”",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Quotes by Ng Pay Zhi",
+          "original_date": "2018-05-24T12:42:05.387Z"
+        },
+        "taxonomies": {
+          "category": [
+            "life"
+          ],
+          "tag": [
+            "quotes",
+            "life"
+          ]
+        }
+      },
+      {
+        "id": "posts-ssh-login-using-key-only",
+        "slug": "ssh-login-using-key-only",
+        "status": "published",
+        "data": {
+          "title": "SSH login using key only",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "Connect to remote server using local machine/client ssh key for authentication.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Generate SSH key using the command ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-1",
+                  "text": "ssh-keygen",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-2",
+                  "text": " in OS X and Linux terminal if is not already generated at ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-3",
+                  "text": "/.ssh",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-4",
+                  "text": ". Window user can use PuttyGen.",
+                  "marks": []
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "Copy client ssh key to remote machine authorized_key file",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-1",
+                  "text": "\n",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-2",
+                  "text": "cat \\~/.ssh/id_rsa.pub | ssh user@123.45.56.78 “mkdir -p \\~/.ssh && cat >> ~/.ssh/authorized_keys",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "Edit remote machine ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-1",
+                  "text": "/etc/ssh/sshd_config PasswordAuthentication no RSAAuthentication yes PubkeyAuthentication yes",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "h2",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Bonus: Generate server private key for anywhere access using key only",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Generate key on server ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-1",
+                  "text": "ssh-keygen",
+                  "marks": [
+                    "code"
+                  ]
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "Put the key into authorized_key file ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-1",
+                  "text": "echo \\",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-2",
+                  "text": "cat ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-3",
+                  "text": "~",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-4",
+                  "text": "/.ssh/uploaded_key.pub",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-5",
+                  "text": "`",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-6",
+                  "text": " >> ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-7",
+                  "text": "~",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-8",
+                  "text": "/.ssh/authorized_keys`",
+                  "marks": []
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "Copy key from machine to local machine using SCP ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-1",
+                  "text": "scp user@192.168.0.103:/home/user/.ssh/id_rsa ~/user/Desktop",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-2",
+                  "text": " (Edit the username, IP address and folder accordingly)",
+                  "marks": []
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "Convert the ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-1",
+                  "text": "id_rsa",
+                  "marks": [
+                    "code"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-2",
+                  "text": " file to putty file for use in Putty",
+                  "marks": []
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "Connect using Putty",
+                  "marks": []
+                }
+              ],
+              "listItem": "number",
+              "level": 1
+            }
+          ],
+          "excerpt": "How to connect to remote server using SSH key only",
+          "original_date": "2015-05-14T12:31:14.155Z"
+        },
+        "taxonomies": {
+          "category": [
+            "code"
+          ],
+          "tag": [
+            "code",
+            "linux",
+            "tips"
+          ]
+        }
+      },
+      {
+        "id": "posts-my-tech-news-source",
+        "slug": "my-tech-news-source",
+        "status": "published",
+        "data": {
+          "title": "Where did i get all those tech news you asked?",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "Here are some of the top site i visit almost in a daily basis, whether directly or consumed via apps such as Pulse or Flipboard.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-1-markDefs-0",
+                  "href": "https://www.theverge.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "The Verge",
+                  "marks": [
+                    "content-1-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-1",
+                  "text": ", if you are looking for a daily news this is a good place to start. It doesn't overcrowd you with news every minute but a nice summary or breaking news of the day ☺",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-2-markDefs-0",
+                  "href": "https://news.ycombinator.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "Hacker News",
+                  "marks": [
+                    "content-2-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-1",
+                  "text": " (Y Combinator), any crazy or super popular random tech site or new programming language or MH370 or just about any crazy stuff (generally tech related) you can find it here. It is based on a voting system where popular links are being upvoted to the top.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-3-markDefs-0",
+                  "href": "http://lifehacker.com/"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-3-markDefs-1",
+                  "href": "HowToGeek"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "Lifehacker",
+                  "marks": [
+                    "content-3-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-1",
+                  "text": ", this site is a bit more technical in the sense of teaching you how to make a OS X USB disk to Top 10 App you must download to How to make full use of your raspberry pi. If you like this site and want a more technical version and all kinds of nice tutorial such as making your own NAS or Configuring your WiFi newtork go check out ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-2",
+                  "text": "HowToGeek",
+                  "marks": [
+                    "content-3-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-3",
+                  "text": ".",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-4-markDefs-0",
+                  "href": "http://gizmodo.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "If I get too bored I might go and read ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-1",
+                  "text": "Gizmodo",
+                  "marks": [
+                    "content-4-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-2",
+                  "text": " for other random tech news, Gizmodo is nice that it sometimes cover news that are not covered on other generic tech news site. Article related to AI or to how MCD nugget are made to Kim Kardashian LOL.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-5-markDefs-0",
+                  "href": "http://techcrunch.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Techcrunch",
+                  "marks": [
+                    "content-5-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-1",
+                  "text": ", is usually about the tech industry as whole or startup related stuff. It is a pretty good site to have an alternate view on a same topic.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-6-markDefs-0",
+                  "href": "http://arstechnica.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "ArsTechnica",
+                  "marks": [
+                    "content-6-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-1",
+                  "text": ", if you are into super long article such as 10 page review of OS X Yosemite and various of interetsing tech topics",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-7-markDefs-0",
+                  "href": "http://wired.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "Wired",
+                  "marks": [
+                    "content-7-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-1",
+                  "text": " is pretty good too but i seldom visit those site after all these tech news :P",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-8-markDefs-0",
+                  "href": "http://thewirecutter.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "The Wirecutter",
+                  "marks": [
+                    "content-8-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-1",
+                  "text": ", is my favourite site when im in shopping mode. From the best laptop to the best standing desk to the best backpack to even an iPhone casing this is the site to visit. They did extensive review and their review is usually spot, high quality and they usually offer an cheaper alternative or the one to buy if you have an extra cash.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "This list will be updated from time to time :P cheers",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Here are some of the top site i visit almost in a daily basis, whether directly or consumed via apps such as Pulse or Flipboard.",
+          "original_date": "2015-02-25T12:27:29.481Z"
+        },
+        "taxonomies": {
+          "category": [
+            "recommendation"
+          ],
+          "tag": [
+            "tech",
+            "news"
+          ]
+        }
+      },
+      {
+        "id": "posts-rant-jul-4",
+        "slug": "rant-jul-4",
+        "status": "published",
+        "data": {
+          "title": "Rant July 4",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "What keeps you going? Motivation? Interest? Money? Responsibility? To me non of that seems to matter, as I'm able to figure my way around it and dive into the hole of abyss. Feeling yucky and disgusted by myself and the vicious cycle continue as I conduct one escape after the other. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "I figured out that if I'm dealing with human, I can talk my way out of doing x task. Be it submitting a work, deploy an app or washing the dishes. If is dealing with a system in let's say an organisation I would force myself to complete said task as it is not easy to game the system. Assignment due on x date have to be submitted on x date unless I'm able to convince the lecturer to postponed or change the date which is not an easy task.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "Recently I had switched my job from a startup to a corporate and I've been having a pretty productive life until the end of the \"stories\". ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "What is \"stories\" you ask? In a SCRUM development team we have feature to be developed that are called stories. Stories usually encompass a few Acceptance Criteria such as User able to login. User will be presented with the dashboard after login. Dashboard screen consist of x item.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Due to the changing need of the business and product. We ran out of stories and got winded down. We are all being delegated to do \"bugfixing\". It was chill, nice and no worries. But exactly due to that I went stupid and into the abyss. Due to the fact that it is no commitment nevermind style when it comes to most of the bugs. I just take days to finish one silly bug... If i were being forced, I can finish it in 2 hours instead of the 2 days I'm taking to do it now. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "The more I worked the more I understand how myself work. I saw it somewhere saying that we are our worse enemy, we know ourselve the best thus make use of that to make yourself to do what you want. Expolitation and motivation that is how you should make yourself productive I thought.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "Good news is I got transfered to another project, and my manager told me that this would be more relaxed than my previous assignment and that there will be more POC and lesser demanding oversea superior. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "Exciting times ahead... hope I get to do cooler stuff... making my resume more sexy and getting experience that I cant get elsewhere. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "God speed... ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "End of rant :P",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Motivation? Interest? Feeling down? Not sure what I'm writing or whining  ",
+          "original_date": "2019-07-30T09:00:09.550Z"
+        },
+        "taxonomies": {
+          "category": [
+            "life"
+          ],
+          "tag": [
+            "life",
+            "rant"
+          ]
+        }
+      },
+      {
+        "id": "posts-project-beluga",
+        "slug": "project-beluga",
+        "status": "published",
+        "data": {
+          "title": "Project Beluga",
+          "content": [
+            {
+              "_type": "image",
+              "_key": "content-0",
+              "alt": "toddler stares at staircase ",
+              "asset": {
+                "url": "/media/start.jpg"
+              }
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Another day another \"startup\" but this time round, I'm not leading the charge. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "That day my BA/SCRUM master was sitting at the pantry. I went ahead and do what I should do instead of \"running away\". I did the hard thing, not the easy and ignorance nobody see me and run easy thing.  ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "I was new in the company, I should talk to people I said to myself, and I sat down. \"Hey Nic\", I said, then we proceed to talk about some general life stuff. Then he suddenly stroke me with, \"Hey Joel, I have this idea...\". Immediately I know where is this heading. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "The nice thing this round is that my friend/colleague is leading the charge. He created \"sprints\" in Jira, talked to potential customers, researched about funding options and discussed with me and my cool BE \"tech lead\" colleague/friend. It was cool and nice, really enjoyed the time and discussion we had. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "Now we just need to get started and get things done. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "developing...",
+                  "marks": [
+                    "em"
+                  ]
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-7-markDefs-0",
+                  "href": "https://malcolmkee.com/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "PS: One of the reason I went ahead and write this blog post that I did not intend to write is all because of this person ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-1",
+                  "text": "Malcolm",
+                  "marks": [
+                    "content-7-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-2",
+                  "text": ". He is a superb React developer, dedicating his time teaching people React.js for free. I saw his blog and be like \"Hey! He wrote a blog post every single month!, aren't that what I wanted to do but I didn't?\". And there goes my blog post...",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Another day another \"startup\" but this time round, I'm not leading the charge",
+          "original_date": "2019-08-07T09:34:56.245Z"
+        },
+        "taxonomies": {
+          "category": [
+            "startup"
+          ],
+          "tag": [
+            "startup"
+          ]
+        }
+      },
+      {
+        "id": "posts-rn-workshop-sept-2019",
+        "slug": "rn-workshop-sept-2019",
+        "status": "published",
+        "data": {
+          "title": "React Native Workshop @ HELP College 2019",
+          "content": [
+            {
+              "_type": "block",
+              "_key": "content-0",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-0-markDefs-0",
+                  "href": "https://docs.joevo2.com/workshop/create-your-first-react-native-mobile-app-haze-api-app"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-0",
+                  "text": "Hi there, it has been a while since the last post. I just conducted my React Native workshop in HELP College for the 3rd time and I guess 3rd time a charm? This time I conducted it with a nice ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-1",
+                  "text": "GitBook course material",
+                  "marks": [
+                    "content-0-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-0-children-2",
+                  "text": ", where I took a few days to create and most of the attendee are able to go though it even those that have no prior programming knowledge. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "Really glad everything went well especially with the lecturer, staff and my brother and his friend's help. Everything went smoothly and all of them learnt something useful. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "The nicest thing happened in the workshop is that I taught them how easy it is to create React component, styling as well as how to read the React Native documentation where they went wild and explore all kinds of other component that I did not cover. I was impressed and happy that they went ahead and explorer, which is the goal of the tutorial, showing them what is possible and enabling them to create apps with their own hand. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "image",
+              "_key": "content-3",
+              "alt": "",
+              "asset": {
+                "url": "/media/70831694_10157440924278506_5337286821434884096_n.jpg"
+              }
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "Next I would need to conduct two related talks regarding React Native Web and Expo Web in iflix and Fave office in Malaysia. It's gonna be an exciting week ahead, other than the anxiety and procrastination :D ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [
+                {
+                  "_type": "link",
+                  "_key": "content-5-markDefs-0",
+                  "href": "https://twitter.com/Baconbrix"
+                },
+                {
+                  "_type": "link",
+                  "_key": "content-5-markDefs-1",
+                  "href": "https://baconbrix.gitbook.io/react-native-web/"
+                }
+              ],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": "PS: Have to thanks ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-1",
+                  "text": "Evan Bacon",
+                  "marks": [
+                    "content-5-markDefs-0"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-2",
+                  "text": " for his own ",
+                  "marks": []
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-3",
+                  "text": "GitBook on Expo Web",
+                  "marks": [
+                    "content-5-markDefs-1"
+                  ]
+                },
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-4",
+                  "text": " which inspired me to do the same.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "image",
+              "_key": "content-6",
+              "alt": "",
+              "asset": {
+                "url": "/media/capture.png"
+              }
+            },
+            {
+              "_type": "image",
+              "_key": "content-7",
+              "alt": "",
+              "asset": {
+                "url": "/media/capture1.png"
+              }
+            }
+          ],
+          "excerpt": "Conducted another React Native workshop, this time with a nifty GitBook course content :D ",
+          "original_date": "2019-09-24T06:26:12.328Z"
+        },
+        "taxonomies": {
+          "category": [
+            "react-native"
+          ],
+          "tag": [
+            "react-native",
+            "workshop",
+            "coding"
+          ]
+        }
+      },
+      {
+        "id": "posts-what-happened-on-2021",
+        "slug": "what-happened-on-2021",
+        "status": "published",
+        "data": {
+          "title": "2020",
+          "content": [
+            {
+              "_type": "image",
+              "_key": "content-0",
+              "alt": "",
+              "asset": {
+                "url": "/media/engin-akyurt-_hn4zngxh5w-unsplash-1-.jpg"
+              }
+            },
+            {
+              "_type": "block",
+              "_key": "content-1",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-1-children-0",
+                  "text": "The year where the virus hit.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-2",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-2-children-0",
+                  "text": "It was all fun and interesting at the beginning. Iran got a drone strike from US, HK protesting have lasted for probably 6 month or more, Australian forest fire were raging, the COVID was just getting started and it was being called Wuhan virus at first, then the virus hit our country for real. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-3",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-3-children-0",
+                  "text": "It was only a few imported cases, then the Sheraton incident happened. The government that we've voted in got ousted. The Parliament disbanded, our dear beloved Dr Mahathir got selected as the interim Prime Minister. Then Muhyiddin took power and Bersatu left Pakatan Harapan to form the Perikatan National with Umno and PAS.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-4",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-4-children-0",
+                  "text": "In the midst of the power struggle, the virus broke lose and we got our first MCO (Movement Control Order) where family got stuck together in tiny apartment, all economic activity were stopped, and the income divide begins to show. Those that are privileged and highly educated got to work from home and probably saved quite a bit of money. Whereas those that are living day to day with their bare hand with sweat could not even go out to beg. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-5",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-5-children-0",
+                  "text": " The privileged wanted a more strict SOP for the opening up of economy, whereas those that are in the other sector wanted quicker opening of various of economy sector. Business are dying, people are starting to sell fruit at traffic light stop and the countries confident toward the government is falling day to day. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-6",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-6-children-0",
+                  "text": "This is the year where are patience are being tested. Our family ties grew stronger or are being torn apart.   ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-7",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-7-children-0",
+                  "text": "We can only hope for the year where true equality and progress are being put forward in our country instead of round and round circle of power struggle. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-8",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-8-children-0",
+                  "text": "War and political power struggle at the end of the day is the people on the ground that suffer the most. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-9",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-9-children-0",
+                  "text": "May God help those in Myanmar, Palestine, Israel, India, Iran, US, North Korea and China. ",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-10",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-10-children-0",
+                  "text": "I yearn for the day where progress are being made, people are not living in dumpster and humanity can unite and progress for the better future.",
+                  "marks": []
+                }
+              ]
+            },
+            {
+              "_type": "block",
+              "_key": "content-11",
+              "style": "normal",
+              "markDefs": [],
+              "children": [
+                {
+                  "_type": "span",
+                  "_key": "content-11-children-0",
+                  "text": "To be continue in 2021...",
+                  "marks": []
+                }
+              ]
+            }
+          ],
+          "excerpt": "Small write up on what had happened in 2021",
+          "original_date": "2021-05-13T04:00:49.374Z"
+        },
+        "taxonomies": {
+          "category": [
+            "life"
+          ],
+          "tag": [
+            "life",
+            "2020"
+          ]
+        }
+      }
+    ]
+  }
+}

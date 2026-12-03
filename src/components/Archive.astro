@@ -1,0 +1,44 @@
+---
+import { getEmDashCollection, getTaxonomyTermsWithCacheHint } from "emdash";
+import Site from "../layouts/Site.astro";
+
+interface Props {
+  taxonomy?: "category" | "tag";
+  slug?: string;
+  page?: number;
+}
+const { taxonomy, slug, page = 0 } = Astro.props;
+const terms = taxonomy ? (await getTaxonomyTermsWithCacheHint(taxonomy)).data : [];
+const term = terms.find((item) => item.slug === slug);
+const filter = taxonomy && term ? { [taxonomy]: term.slug } : undefined;
+const { entries } = await getEmDashCollection("posts", {
+  orderBy: { original_date: "desc", published_at: "desc" },
+  ...(filter ? { where: filter } : {}),
+});
+const size = 5;
+const title = term?.label ?? (taxonomy === "tag" ? "Tags" : taxonomy === "category" ? "Categories" : "Blog");
+const pagePath = (number: number) => number ? "/blog/page/" + number : "/blog";
+const posts = taxonomy ? entries : entries.slice(page * size, (page + 1) * size);
+---
+<Site title={title}>
+  <h1>{title}</h1>
+  {taxonomy && !slug ? (
+    <ul>{terms.map((item) => <li><a href={`/${taxonomy}/${item.slug}`}>{item.label}</a></li>)}</ul>
+  ) : (
+    <>
+      {posts.map(({ id, data }) => (
+        <article>
+          <h2><a href={`/posts/${id}`}>{data.title}</a></h2>
+          {data.excerpt && <p>{data.excerpt}</p>}
+        </article>
+      ))}
+      {posts.length === 0 && <p>No published posts yet.</p>}
+      {!taxonomy && (
+        <nav aria-label="Blog pages">
+          {page > 0 && <a href={pagePath(page - 1)}>Newer posts</a>}
+          {(page + 1) * size < entries.length && <a href={pagePath(page + 1)}>Older posts</a>}
+        </nav>
+      )}
+    </>
+  )}
+</Site>

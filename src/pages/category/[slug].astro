@@ -1,0 +1,9 @@
+---
+import { getTaxonomyTermsWithCacheHint } from "emdash";
+import Archive from "../../components/Archive.astro";
+
+const slug = Astro.params.slug;
+const { data: terms } = await getTaxonomyTermsWithCacheHint("category");
+if (!terms.some((term) => term.slug === slug)) return Astro.rewrite("/404");
+---
+<Archive taxonomy="category" slug={slug} />

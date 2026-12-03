@@ -1,0 +1,7 @@
+---
+import redirects from "../legacy-routes.json";
+
+const path = "/" + (Astro.params.legacy ?? "").replace(/\/$/, "");
+if (Object.hasOwn(redirects, path)) return Astro.redirect(redirects[path as keyof typeof redirects], 301);
+return Astro.rewrite("/404");
+---

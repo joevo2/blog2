@@ -1,0 +1,23 @@
+---
+interface Props { title: string; description?: string }
+const { title, description } = Astro.props;
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === "Joel Yek" ? title : title + " · Joel Yek"}</title>
+    {description && <meta name="description" content={description} />}
+    <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="Joel Yek" />
+  </head>
+  <body>
+    <header><a href="/">Joel Yek</a> <a href="/blog">Blog</a></header>
+    <main><slot /></main>
+  </body>
+</html>
+<style is:global>
+  body { margin: 0 auto; max-width: 44rem; padding: 1.25rem; font: 100%/1.65 system-ui, sans-serif; }
+  img { max-width: 100%; height: auto; }
+  pre { overflow: auto; }
+</style>

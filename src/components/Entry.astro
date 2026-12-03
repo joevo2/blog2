@@ -1,0 +1,28 @@
+---
+import { getEmDashEntry } from "emdash";
+import { PortableText } from "emdash/ui";
+import Site from "../layouts/Site.astro";
+
+interface Props {
+  collection: "pages" | "posts";
+  slug: string;
+}
+const { collection, slug } = Astro.props;
+const { entry } = await getEmDashEntry(collection, slug);
+if (!entry) Astro.response.status = 404;
+const data = entry?.data;
+const originalDate = data && "original_date" in data ? data.original_date : undefined;
+const excerpt = data && "excerpt" in data ? data.excerpt : undefined;
+const date = originalDate ? new Date(originalDate) : data?.publishedAt;
+---
+<Site title={data?.title ?? "Page not found"} description={excerpt}>
+  {entry ? (
+    <article>
+      <h1 {...entry.edit.title}>{entry.data.title}</h1>
+      {collection === "posts" && date && (
+        <time datetime={date.toISOString()}>{date.toLocaleDateString("en-MY", { dateStyle: "long", timeZone: "UTC" })}</time>
+      )}
+      {entry.data.content && <div {...entry.edit.content}><PortableText value={entry.data.content} /></div>}
+    </article>
+  ) : <h1>Page not found</h1>}
+</Site>

@@ -1,0 +1,9 @@
+---
+import { getEmDashEntry } from "emdash";
+import Entry from "../../components/Entry.astro";
+
+const slug = Astro.params.slug ?? "";
+const { entry } = await getEmDashEntry("posts", slug);
+if (!entry) return Astro.rewrite("/404");
+---
+<Entry collection="posts" slug={slug} />

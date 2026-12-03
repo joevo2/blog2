@@ -1,0 +1,12 @@
+---
+import { getEmDashCollection } from "emdash";
+import Archive from "../../../components/Archive.astro";
+
+const raw = Astro.params.page ?? "";
+const page = /^[1-9]\d*$/.test(raw) ? Number(raw) : Infinity;
+const { entries } = await getEmDashCollection("posts", {
+  orderBy: { original_date: "desc", published_at: "desc" },
+});
+if (page * 5 >= entries.length) return Astro.rewrite("/404");
+---
+<Archive page={page} />
