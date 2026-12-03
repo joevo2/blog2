@@ -1,6 +1,7 @@
 ---
 import { getEmDashEntry } from "emdash";
 import { PortableText } from "emdash/ui";
+import { CommentForm, Comments } from "emdash/ui/comments";
 import Site from "../layouts/Site.astro";
 
 interface Props {
@@ -25,4 +26,17 @@ const date = originalDate ? new Date(originalDate) : data?.publishedAt;
       {entry.data.content && <div {...entry.edit.content}><PortableText value={entry.data.content} /></div>}
     </article>
   ) : <h1>Page not found</h1>}
+  {entry && collection === "posts" && (
+    <section class="post-discussion" aria-labelledby="discussion-title">
+      <h2 id="discussion-title">Discussion</h2>
+      <Comments collection="posts" contentId={entry.data.id} threaded />
+      <CommentForm collection="posts" contentId={entry.data.id} />
+    </section>
+  )}
 </Site>
+<style>
+  .post-discussion { margin-top: 52px; padding-top: 12px; border-top: 1px solid #e6e6e6; }
+  .post-discussion:not(:has(.ec-comment-form, .ec-comments)) { display: none; }
+  .post-discussion :global(.ec-comment-form) { border-color: #e6e6e6; }
+  .post-discussion :global(.ec-comment-form :is(input, textarea, button)) { font: inherit; }
+</style>

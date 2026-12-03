@@ -75,6 +75,7 @@ const seed = {
     { slug: "pages", label: "Pages", labelSingular: "Page", urlPattern: "/pages/{slug}", fields },
     {
       slug: "posts", label: "Posts", labelSingular: "Post", urlPattern: "/posts/{slug}",
+      commentsEnabled: true,
       fields: [
         ...fields,
         { slug: "excerpt", label: "Description", type: "text" },

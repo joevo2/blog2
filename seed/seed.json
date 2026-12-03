@@ -42,6 +42,7 @@
       "label": "Posts",
       "labelSingular": "Post",
       "urlPattern": "/posts/{slug}",
+      "commentsEnabled": true,
       "fields": [
         {
           "slug": "title",
