@@ -10,7 +10,7 @@ I'm Joel Yek, a web and mobile app developer, speaker, workshop conductor, and p
 
 I mainly develop web app using React and NodeJS, and mobile app with React Native. On the side I give talks and conduct React Native workshop around Malaysia.
 
-Check out the [blog](https://joevo2.com/blog) section for my update, thought and tutorial or you can just follow me on twitter [@joevo2](https://twitter.com/joevo2)
+Check out the [blog](/blog) section for my update, thought and tutorial or you can just follow me on twitter [@joevo2](https://twitter.com/joevo2)
 
 ## Recent Progress
 

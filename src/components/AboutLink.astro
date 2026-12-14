@@ -1,0 +1,13 @@
+---
+import { Link } from "emdash/ui";
+
+interface Props {
+  node: { markDef: { _type: "link"; _key: string; href: string; blank?: boolean; title?: string } };
+}
+const { node } = Astro.props;
+const mark = node?.markDef;
+// Older About content is already stored in EmDash with the production URL.
+const sameSiteMark = mark?.href === "https://joevo2.com/blog" ? { ...mark, href: "/blog" } : mark;
+---
+
+<Link node={sameSiteMark === mark ? node : { ...node, markDef: sameSiteMark }}><slot /></Link>

@@ -3,6 +3,7 @@ import { getEmDashEntry } from "emdash";
 import { PortableText } from "emdash/ui";
 import { CommentForm, Comments } from "emdash/ui/comments";
 import Site from "../layouts/Site.astro";
+import AboutLink from "./AboutLink.astro";
 
 interface Props {
   collection: "pages" | "posts";
@@ -12,6 +13,7 @@ const { collection, slug } = Astro.props;
 const { entry } = await getEmDashEntry(collection, slug);
 if (!entry) Astro.response.status = 404;
 const data = entry?.data;
+const components = collection === "pages" && slug === "about" ? { mark: { link: AboutLink } } : undefined;
 const originalDate = data && "original_date" in data ? data.original_date : undefined;
 const excerpt = data && "excerpt" in data ? data.excerpt : undefined;
 const date = originalDate ? new Date(originalDate) : data?.publishedAt;
@@ -23,7 +25,7 @@ const date = originalDate ? new Date(originalDate) : data?.publishedAt;
       {collection === "posts" && date && (
         <time datetime={date.toISOString()}>{date.toLocaleDateString("en-MY", { dateStyle: "long", timeZone: "UTC" })}</time>
       )}
-      {entry.data.content && <div {...entry.edit.content}><PortableText value={entry.data.content} /></div>}
+      {entry.data.content && <div {...entry.edit.content}><PortableText value={entry.data.content} components={components} /></div>}
     </article>
   ) : <h1>Page not found</h1>}
   {entry && collection === "posts" && (
