@@ -30,9 +30,6 @@ const contacts = [
   <a href="/"><img class="portrait" src="/photo.jpg" width="75" height="75" alt="Joel Yek" /></a>
   <p class="author"><a href="/">Joel Yek</a></p>
   <p class="bio">Here is where I do my long form post, anything else tweet me 😊</p>
-  <a class="coffee" href="https://www.buymeacoffee.com/joevo2">
-    <img src="https://bmc-cdn.nyc3.digitaloceanspaces.com/BMC-button-images/custom_images/black_img.png" alt="Buy Me A Coffee" />
-  </a>
   <nav aria-label="Main navigation">
     <ul class="menu">
       {menu.map(({ label, href, active }) => <li><a href={href} aria-current={active ? "page" : undefined}>{label}</a></li>)}
@@ -51,7 +48,6 @@ const contacts = [
   .author { margin: 13px 0; font-size: 18px; font-weight: 600; }
   .author a, .menu a, .contacts a { color: var(--text); }
   .bio { color: var(--muted); margin: 0 0 26px; }
-  .coffee { display: inline-block; }
   .menu, .contacts { list-style: none; padding: 0; }
   .menu { margin: 0 0 26px; }
   .menu li { margin: 10px 0; }
