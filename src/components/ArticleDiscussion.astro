@@ -1,0 +1,27 @@
+---
+import { CommentForm, Comments } from "emdash/ui/comments";
+import { env } from "cloudflare:workers";
+interface Props { contentId: string; checkPublished?: boolean }
+const { contentId, checkPublished = false } = Astro.props;
+let showDiscussion = !checkPublished;
+if (checkPublished) {
+  try {
+    showDiscussion = !!await (env.DB as D1Database).prepare(
+      "SELECT 1 FROM ec_posts WHERE id = ? AND status = 'published' AND deleted_at IS NULL"
+    ).bind(contentId).first();
+  } catch {
+    // A stale island URL or temporary database error must not expose discussion.
+  }
+}
+---
+{showDiscussion && <section class="post-discussion" aria-labelledby="discussion-title">
+  <h2 id="discussion-title">Discussion</h2>
+  <Comments collection="posts" contentId={contentId} threaded />
+  <CommentForm collection="posts" contentId={contentId} />
+</section>}
+<style>
+  .post-discussion { margin-top: 52px; padding-top: 12px; border-top: 1px solid #e6e6e6; }
+  .post-discussion:not(:has(.ec-comment-form, .ec-comments)) { display: none; }
+  .post-discussion :global(.ec-comment-form) { border-color: #e6e6e6; }
+  .post-discussion :global(.ec-comment-form :is(input, textarea, button)) { font: inherit; }
+</style>

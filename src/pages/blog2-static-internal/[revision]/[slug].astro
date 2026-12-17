@@ -1,0 +1,40 @@
+---
+import { getEmDashCollection, getEmDashEntry } from "emdash";
+import { env } from "cloudflare:workers";
+import Entry from "../../../components/Entry.astro";
+import { livePostRevision } from "../../../lib/static-articles";
+
+export const prerender = true;
+
+export async function getStaticPaths() {
+  if (import.meta.env.BLOG2_STATIC_ARTICLES !== "1") return [];
+  const { entry: about, error: seedError } = await getEmDashEntry("pages", "about");
+  if (seedError || !about) throw new Error("The beta build could not read published content from D1.");
+  const paths = [];
+  let cursor: string | undefined;
+  do {
+    const { entries, error, nextCursor } = await getEmDashCollection("posts", {
+      status: "published", limit: 50, cursor,
+    });
+    if (error) throw error;
+    for (const entry of entries) {
+      const slug = entry.data.slug;
+      if (typeof slug === "string" && /^[A-Za-z0-9][A-Za-z0-9._~-]*$/.test(slug)) {
+        const revision = await livePostRevision(env.DB as D1Database, slug);
+        if (revision) paths.push({ params: { slug, revision } });
+      }
+    }
+    cursor = nextCursor;
+  } while (cursor);
+  return paths;
+}
+const { slug, revision } = Astro.params;
+if (!slug || !revision || await livePostRevision(env.DB as D1Database, slug) !== revision) {
+  throw new Error("Published state changed during the static build; retry the build.");
+}
+const { entry, error } = await getEmDashEntry("posts", slug);
+if (error || !entry || await livePostRevision(env.DB as D1Database, slug) !== revision) {
+  throw new Error("Published state changed during the static build; retry the build.");
+}
+---
+<Entry collection="posts" slug={slug} staticArticle entrySnapshot={entry} />

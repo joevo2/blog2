@@ -1,16 +1,18 @@
 ---
 import { getEmDashEntry } from "emdash";
 import { PortableText } from "emdash/ui";
-import { CommentForm, Comments } from "emdash/ui/comments";
+import ArticleDiscussion from "./ArticleDiscussion.astro";
 import Site from "../layouts/Site.astro";
 import AboutLink from "./AboutLink.astro";
 
 interface Props {
   collection: "pages" | "posts";
   slug: string;
+  staticArticle?: boolean;
+  entrySnapshot?: Awaited<ReturnType<typeof getEmDashEntry>>["entry"];
 }
-const { collection, slug } = Astro.props;
-const { entry } = await getEmDashEntry(collection, slug);
+const { collection, slug, staticArticle = false, entrySnapshot } = Astro.props;
+const entry = entrySnapshot ?? (await getEmDashEntry(collection, slug)).entry;
 if (!entry) Astro.response.status = 404;
 const data = entry?.data;
 const components = collection === "pages" && slug === "about" ? { mark: { link: AboutLink } } : undefined;
@@ -28,17 +30,7 @@ const date = originalDate ? new Date(originalDate) : data?.publishedAt;
       {entry.data.content && <div {...entry.edit.content}><PortableText value={entry.data.content} components={components} /></div>}
     </article>
   ) : <h1>Page not found</h1>}
-  {entry && collection === "posts" && (
-    <section class="post-discussion" aria-labelledby="discussion-title">
-      <h2 id="discussion-title">Discussion</h2>
-      <Comments collection="posts" contentId={entry.data.id} threaded />
-      <CommentForm collection="posts" contentId={entry.data.id} />
-    </section>
-  )}
+  {entry && collection === "posts" && (staticArticle
+    ? <ArticleDiscussion contentId={entry.data.id} checkPublished server:defer />
+    : <ArticleDiscussion contentId={entry.data.id} />)}
 </Site>
-<style>
-  .post-discussion { margin-top: 52px; padding-top: 12px; border-top: 1px solid #e6e6e6; }
-  .post-discussion:not(:has(.ec-comment-form, .ec-comments)) { display: none; }
-  .post-discussion :global(.ec-comment-form) { border-color: #e6e6e6; }
-  .post-discussion :global(.ec-comment-form :is(input, textarea, button)) { font: inherit; }
-</style>

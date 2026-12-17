@@ -21,6 +21,11 @@ export default defineConfig({
       database: d1({ binding: "DB" }),
       toolbar: "client",
       plugins: [{
+        id: "blog2-static-publish",
+        version: "1.0.0",
+        format: "native",
+        entrypoint: fileURLToPath(new URL("./src/plugins/static-publish.ts", import.meta.url)),
+      }, {
         id: "blog2-comment-email",
         version: "1.0.0",
         format: "native",
