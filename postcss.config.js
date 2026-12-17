@@ -4,7 +4,7 @@ const lost = require('lost');
 const pxtorem = require('postcss-pxtorem');
 const autoprefixer = require('autoprefixer');
 
-module.exports = [
+module.exports = { plugins: [
   lost(),
   pxtorem({
     rootValue: 16,
@@ -34,4 +34,4 @@ module.exports = [
     minPixelValue: 0
   }),
   autoprefixer()
-];
+] };

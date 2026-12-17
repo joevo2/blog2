@@ -1,9 +1,9 @@
 'use strict';
 
 const siteConfig = require('./config.js');
-const postCssPlugins = require('./postcss-config.js');
 
 module.exports = {
+  trailingSlash: 'ignore',
   siteMetadata: {
     url: siteConfig.url,
     title: siteConfig.title,
@@ -50,6 +50,7 @@ module.exports = {
           }
         `,
         feeds: [{
+          title: siteConfig.title,
           serialize: ({ query: { site, allMarkdownRemark } }) => (
             allMarkdownRemark.edges.map((edge) => Object.assign({}, edge.node.frontmatter, {
               description: edge.node.frontmatter.description,
@@ -63,7 +64,7 @@ module.exports = {
               {
                 allMarkdownRemark(
                   limit: 1000,
-                  sort: { order: DESC, fields: [frontmatter___date] },
+                  sort: { frontmatter: { date: DESC } },
                   filter: { frontmatter: { template: { eq: "post" }, draft: { ne: true } } }
                 ) {
                   edges {
@@ -117,7 +118,7 @@ module.exports = {
     'gatsby-plugin-sharp',
     'gatsby-plugin-netlify',
     {
-      resolve: 'gatsby-plugin-netlify-cms',
+      resolve: 'gatsby-plugin-decap-cms',
       options: {
         modulePath: `${__dirname}/src/cms/cms.js`,
       }
@@ -130,37 +131,6 @@ module.exports = {
           head: true,
         },
       },
-    },
-    {
-      resolve: 'gatsby-plugin-sitemap',
-      options: {
-        query: `
-          {
-            site {
-              siteMetadata {
-                url
-              }
-            }
-            allSitePage(
-              filter: {
-                path: { regex: "/^(?!/404/|/404.html|/dev-404-page/)/" }
-              }
-            ) {
-              edges {
-                node {
-                  path
-                }
-              }
-            }
-          }
-        `,
-        output: '/sitemap.xml',
-        serialize: ({ site, allSitePage }) => allSitePage.edges.map((edge) => ({
-          url: site.siteMetadata.url + edge.node.path,
-          changefreq: 'daily',
-          priority: 0.7
-        }))
-      }
     },
     {
       resolve: 'gatsby-plugin-manifest',
@@ -181,12 +151,10 @@ module.exports = {
       resolve: 'gatsby-plugin-sass',
       options: {
         implementation: require('sass'),
-        postCssPlugins: [...postCssPlugins],
-        cssLoaderOptions: {
-          camelCase: false,
-        }
+        cssLoaderOptions: { modules: { namedExport: false, exportLocalsConvention: 'asIs' } },
       }
     },
+    'gatsby-plugin-postcss',
     'gatsby-plugin-flow',
   ]
 };

@@ -1,7 +1,7 @@
 [build]
   publish = "public"
-  # Gatsby 2 build tools still use MD4 for build-time cache keys.
-  command = "NODE_OPTIONS=--openssl-legacy-provider yarn build"
+  command = "yarn build"
 [build.environment]
+  NODE_VERSION = "24"
   YARN_VERSION = "1.22.22"
   YARN_FLAGS = "--frozen-lockfile --no-ignore-optional"
